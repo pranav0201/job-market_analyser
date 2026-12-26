@@ -1,0 +1,7 @@
+pandas
+openpyxl
+requests
+google-genai
+mysql-connector-python
+python-dotenv
+pydantic
